@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AI Tourism Multi-Agent Planner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="hero">
+      <h1>🌍 AI Tourism Agent</h1>
+      <p>
+        Enter a city and let the <b>Tourism AI</b> talk to its
+        <span class="tag weather">Weather Agent</span> and
+        <span class="tag places">Places Agent</span> for you.
+      </p>
+    </header>
+
+    <main class="content">
+      <section class="card input-card">
+        <h2>Plan your trip</h2>
+        <label for="city-input">City you want to visit</label>
+        <input
+          id="city-input"
+          type="text"
+          placeholder="e.g. Bangalore, Paris, Tokyo"
+        />
+
+        <p class="hint">
+          Choose what you want the AI to do:
+        </p>
+
+        <div class="button-row">
+          <button id="btn-go" class="btn both">
+            🚀 Let’s go
+          </button>
+        </div>
+
+
+        <p class="note">
+          Examples:<br />
+          • “Bangalore” → click <b>Weather only</b><br />
+          • “Bangalore” → click <b>Places only</b><br />
+          • “Bangalore” → click <b>Weather + Places</b>
+        </p>
+      </section>
+
+      <section class="results-grid">
+        <article class="card ai-card">
+          <h2>🤖 Tourism AI Agent</h2>
+          <div id="ai-response" class="ai-bubble">
+            Ask the AI by entering a city and pressing a button.
+          </div>
+        </article>
+
+        <article class="card weather-card">
+          <h2>☁️ Weather Agent</h2>
+          <div id="weather-output" class="agent-output">
+            No data yet.
+          </div>
+        </article>
+
+        <article class="card places-card">
+          <h2>🏛️ Places Agent</h2>
+          <ul id="places-output" class="places-list">
+            <li>No places yet.</li>
+          </ul>
+        </article>
+      </section>
+    </main>
+
+    <footer class="footer">
+      Built with 🧠 multi-agents + 🌐 public APIs
+    </footer>
+  </div>
+
+  <div id="loading-overlay" class="loading hidden">
+    <div class="spinner"></div>
+    <p>Agents are working on your request…</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
